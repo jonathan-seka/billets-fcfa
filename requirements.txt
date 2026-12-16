@@ -1,0 +1,7 @@
+tensorflow>=2.16
+numpy
+pillow
+pandas
+scikit-learn
+matplotlib
+gradio>=4.0

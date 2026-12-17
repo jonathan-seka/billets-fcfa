@@ -8,6 +8,6 @@
   ],
   "taille": 224,
   "seuil": 0.5,
-  "approche": "gele + couleurs douces + recadrage",
+  "approche": "efficientnetb0 gele + couleurs douces + recadrage",
   "recadrage": 0.8
 }

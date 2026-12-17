@@ -2,6 +2,8 @@
 
 Tous les chiffres viennent du notebook [`notebooks/entrainement.ipynb`](../notebooks/entrainement.ipynb).
 
+**En résumé :** le modèle final (EfficientNetB0 pré-entraîné, base gelée) reconnaît **88,2 %** des photos de test (45 / 51), prises sur des billets jamais vus pendant l'entraînement.
+
 ## Les données
 
 260 photos de 24 billets physiques. La séparation est faite **par billet** (numéro de série) : toutes les photos d'un billet sont dans le même ensemble.
@@ -15,9 +17,11 @@ Tous les chiffres viennent du notebook [`notebooks/entrainement.ipynb`](../noteb
 | 10 000 | 4 | 25 | 12 | 12 |
 | **Total** | **24** | **156** | **53** | **51** |
 
-La validation et le test contiennent chacun **un billet par valeur**, jamais vu pendant l'entraînement.
+La validation et le test contiennent chacun **un billet par valeur**, jamais vu pendant l'entraînement. **Tous les choix** (approche, améliorations, modèle de base, seuil) ont été faits sur la validation.
 
-## Comparaison des modèles (validation, 3 graines)
+## Démarche : trois étapes, mesurées sur la validation (3 graines)
+
+### 1. Comparaison de trois approches
 
 | Approche | Accuracy | F1 macro |
 |---|---|---|
@@ -25,66 +29,92 @@ La validation et le test contiennent chacun **un billet par valeur**, jamais vu 
 | MobileNetV2, fine-tuning | 0,497 ± 0,011 | 0,433 ± 0,020 |
 | **MobileNetV2, base gelée** | **0,541 ± 0,011** | **0,489 ± 0,011** |
 
-**Modèle retenu : MobileNetV2, base gelée**, parce qu'il a le meilleur F1 macro sur la validation. Le CNN de zéro a trop de poids à apprendre pour 14 billets. Le fine-tuning modifie plus de poids et apprend davantage par cœur.
+Le CNN de zéro a trop de poids à apprendre (1,2 million) pour 14 billets. Le transfer learning avec la base gelée gagne : il n'apprend que la dernière couche. Le fine-tuning, qui modifie plus de poids, apprend davantage par cœur.
 
-## Amélioration du modèle retenu (validation, 3 graines)
+### 2. Deux améliorations de la préparation des photos
 
-| Version | Accuracy | F1 macro |
+| Version (MobileNetV2 gelé) | Accuracy | F1 macro |
 |---|---|---|
-| Référence (base gelée) | 0,541 ± 0,011 | 0,489 ± 0,011 |
+| Référence | 0,541 ± 0,011 | 0,489 ± 0,011 |
 | Couleurs douces (luminosité et contraste ±10 % au lieu de ±30 %) | 0,459 ± 0,061 | 0,433 ± 0,060 |
 | Recadrage (80 % du centre de la photo) | 0,579 ± 0,022 | 0,578 ± 0,026 |
 | **Les deux** | **0,610 ± 0,029** | **0,619 ± 0,029** |
 
-**Version retenue : les deux**, avec un gain bien plus grand que l'écart-type. Le recadrage enlève une partie du décor. Une fois le décor réduit, des couleurs moins modifiées aident à distinguer les billets.
+Le recadrage enlève une partie du décor. Une fois le décor réduit, des couleurs moins modifiées aident à distinguer les billets.
+
+### 3. Un meilleur modèle pré-entraîné
+
+Des photos de nouveaux billets, prises sous une lumière d'intérieur jaune, étaient presque toutes mal reconnues par MobileNetV2. J'ai essayé **EfficientNetB0**, un modèle pré-entraîné sur ImageNet plus récent et de taille comparable, avec la même recette (base gelée, recadrage, couleurs douces).
+
+| Modèle de base | Accuracy | F1 macro |
+|---|---|---|
+| MobileNetV2 | 0,610 ± 0,029 | 0,619 ± 0,029 |
+| **EfficientNetB0** | **0,818 ± 0,029** | **0,809 ± 0,030** |
+
++19 points de F1, bien au-delà de l'écart-type : c'est le plus grand gain du projet.
 
 ## Seuil de confiance
 
-Le seuil est choisi sur la validation, avec un modèle entraîné sans la validation.
+Choisi sur la validation, avec un modèle EfficientNetB0 entraîné sans la validation.
 
 | Seuil | Photos avec réponse | Réponses justes |
 |---|---|---|
-| 0 | 100 % | 64 % |
-| 0,4 | 89 % | 68 % |
-| **0,5** | **68 %** | **75 %** |
-| 0,6 | 53 % | 79 % |
-| 0,7 | 36 % | 79 % |
-| 0,8 | 19 % | 80 % |
+| 0 | 100 % | 85 % |
+| 0,4 | 91 % | 88 % |
+| **0,5** | **75 %** | **90 %** |
+| 0,6 | 43 % | 96 % |
+| 0,7 | 26 % | 93 % |
+| 0,8 | 6 % | 100 % |
 
-**Seuil choisi : 0,5.** Au-dessus, on gagne peu en réponses justes mais on demande beaucoup plus souvent de reprendre la photo.
+**Seuil choisi : 0,5.** Au-dessus, le modèle demanderait de reprendre plus d'une photo sur deux.
 
 ## Résultat final sur le test
 
-Modèle final : base gelée + recadrage + couleurs douces, entraîné sur entraînement + validation (19 billets).
+Modèle final : EfficientNetB0 gelé + recadrage + couleurs douces, entraîné sur entraînement + validation (19 billets).
 
-- **Taux de bonnes réponses : 74,5 % (38 / 51 photos)**, F1 macro 0,74
-- **Avec le seuil 0,5 :** réponse donnée pour 76 % des photos, dont **79 % justes**. Pour les autres, le programme répond « Reprends la photo ».
+- **Taux de bonnes réponses : 88,2 % (45 / 51 photos)**, F1 macro 0,88
+- **Avec le seuil 0,5 :** réponse donnée pour 84 % des photos, dont **86 % justes**. Pour les autres, le programme répond « Reprends la photo ».
 
 ![Matrice de confusion](matrice_confusion_test.png)
 
-| Valeur | Bien reconnues | Principales confusions |
+| Valeur | Bien reconnues | Confusions |
 |---|---|---|
-| 500 | 5 / 10 | billet très usé, pris pour 1 000, 2 000, 5 000 ou 10 000 |
-| 1 000 | 9 / 10 | |
-| 2 000 | 9 / 10 | |
-| 5 000 | 5 / 9 | 4 prises pour des 10 000 |
+| 500 | 7 / 10 | 3 prises pour des 1 000 |
+| 1 000 | 9 / 10 | 1 prise pour un 2 000 |
+| 2 000 | 10 / 10 | |
+| 5 000 | 9 / 9 | |
 | 10 000 | 10 / 12 | 2 prises pour des 5 000 |
 
-**Note d'honnêteté :** le test a été évalué deux fois, une fois avec le premier modèle (66,7 %) et une fois avec le modèle amélioré (74,5 %). Le choix de l'amélioration a été fait **uniquement sur la validation**, jamais en regardant le test.
+**Évolution sur le même test :** 66,7 % (MobileNetV2 gelé) → 74,5 % (+ recadrage et couleurs douces) → **88,2 % (EfficientNetB0)**. Le test a servi à mesurer chaque version, mais aucun choix n'a été fait en le regardant.
 
 ## 3 erreurs expliquées
 
+Les 6 erreurs du test ont toutes une confiance faible (51 à 69 %).
+
 | Photo | Vrai billet | Prédiction | Cause probable |
 |---|---|---|---|
-| [500_E_08](../data/images/500/500_E_08.jpg) | 500 | 1 000 (64 %) | Le billet est **plié en quatre** : on ne voit qu'un coin, sans le chiffre ni le motif principal. Le modèle n'a presque aucun indice et se trompe en étant assez confiant, donc le seuil ne l'arrête pas. |
-| [500_E_01](../data/images/500/500_E_01.jpg) | 500 | 1 000 (61 %) | Billet **très usé et délavé** : ses couleurs orangées passées le rapprochent du billet de 1 000. Le modèle s'appuie beaucoup sur la couleur. |
-| [500_E_04](../data/images/500/500_E_04.jpg) | 500 | 5 000 (36 %) | Photo **prise de très près** : le billet déborde du cadre, et le fond est un **pagne très coloré** (bleu, vert, jaune). Le modèle hésite, avec une confiance de 36 % sous le seuil : `predire.py` répond « Reprends la photo », ce qui est le bon comportement. |
+| [500_E_08](../data/images/500/500_E_08.jpg) | 500 | 1 000 (69 %) | Billet **plié en quatre** : on ne voit qu'un coin, sans le motif principal. Le modèle a peu d'indices, et la couleur orangée d'un 500 usé ressemble à celle d'un 1 000. |
+| [500_E_09](../data/images/500/500_E_09.jpg) | 500 | 1 000 (54 %) | Billet **pris de très loin** : il occupe une toute petite partie de la photo (chaise, cahier rouge, pieds). Même recadrée, l'image contient surtout du décor. |
+| [10000_D_04](../data/images/10000/10000_D_04.jpg) | 10 000 | 5 000 (51 %) | Billet posé sur un **pagne à grosses fleurs très colorées**, qui perturbe les couleurs. La confiance est juste au-dessus du seuil : le modèle hésitait. |
 
-Ces trois erreurs portent sur **le même billet de 500, très abîmé**. Avec un seul billet par valeur dans le test, un billet difficile pèse lourd sur le score.
+Les autres erreurs suivent les mêmes causes : 1000_E_09 et 10000_D_05 sont aussi pris de loin (billet sur un ordinateur, billet tenu en main au milieu d'une pièce).
+
+## Test sur de nouveaux billets
+
+J'ai aussi photographié deux billets absents du jeu de données (un 500 et un 2 000), sous une lumière d'intérieur jaune (8 photos) :
+
+| | MobileNetV2 | EfficientNetB0 |
+|---|---|---|
+| Réponses justes | 0 / 8 | 2 / 8 |
+| Réponses fausses | 6 / 8 | 1 / 8 |
+| « Reprends la photo » | 2 / 8 | 5 / 8 |
+
+EfficientNetB0 se trompe beaucoup moins : quand il hésite, il demande une nouvelle photo. Ce test montre aussi la limite principale du projet : avec seulement 4 à 6 billets par valeur, un billet nouveau sous une lumière inhabituelle reste difficile.
 
 ## Ce que j'en retiens
 
-- **La quantité de billets différents compte plus que tout** : avec 14 billets, le transfer learning est indispensable.
-- **Séparer par billet physique** donne un score honnête, proche de ce qui arrivera avec de nouveaux billets.
+- **La quantité de billets différents compte plus que tout** : avec 14 billets d'entraînement, le transfer learning est indispensable.
+- **Le choix du modèle pré-entraîné compte beaucoup** : EfficientNetB0 apporte +19 points de F1 sur la validation par rapport à MobileNetV2.
+- **Séparer par billet physique** donne un score honnête, proche de ce qui arrive avec de nouveaux billets.
 - **Le seuil de confiance** évite une partie des erreurs : quand le modèle hésite, il demande une nouvelle photo.
 - **Le cadrage compte** : un billet qui remplit la photo est mieux reconnu.

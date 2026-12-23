@@ -1,7 +1,11 @@
+# Utilisation (predire.py, app.py)
 tensorflow>=2.16
 numpy
 pillow
+onnxruntime
+gradio>=4.0
+# Analyse et entraînement (notebook, entrainement_v2/)
 pandas
 scikit-learn
 matplotlib
-gradio>=4.0
+ultralytics

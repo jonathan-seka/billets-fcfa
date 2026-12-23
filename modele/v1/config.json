@@ -1,0 +1,13 @@
+{
+  "classes": [
+    "500",
+    "1000",
+    "2000",
+    "5000",
+    "10000"
+  ],
+  "taille": 224,
+  "seuil": 0.5,
+  "approche": "efficientnetb0 gele + couleurs douces + recadrage",
+  "recadrage": 0.8
+}

@@ -1,13 +1,8 @@
 {
-  "classes": [
-    "500",
-    "1000",
-    "2000",
-    "5000",
-    "10000"
-  ],
+  "classes": ["500", "1000", "2000", "5000", "10000"],
   "taille": 224,
   "seuil": 0.5,
-  "approche": "efficientnetb0 gele + couleurs douces + recadrage",
-  "recadrage": 0.8
+  "seuil_detection": 0.25,
+  "marge": 0.05,
+  "approche": "v2 : detection YOLOv8n puis classification EfficientNetB0 gele"
 }

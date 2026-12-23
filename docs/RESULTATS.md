@@ -1,5 +1,71 @@
 # Résultats
 
+## Version 2 : détection puis classification
+
+Après la soutenance, j'ai appliqué la remarque du jury : **détecter d'abord le billet**, puis reconnaître sa valeur.
+
+### Étape 1 : le détecteur (YOLOv8n)
+
+- **Annotation** : un rectangle autour du billet sur chacune des 260 photos ([`entrainement_v2/boites_billets.csv`](../entrainement_v2/boites_billets.csv)). Les boîtes ont d'abord été proposées automatiquement (GrabCut : 39 retenues, FastSAM : 131, FastSAM guidé par le classifieur v1 : 20), puis vérifiées une par une ; **70 ont été retracées à la main**.
+- **Entraînement** : YOLOv8n pré-entraîné sur COCO, 40 époques, mêmes billets en train / validation / test que la v1.
+
+| Ensemble | mAP50 | mAP50-95 | Précision | Rappel |
+|---|---|---|---|---|
+| Validation | 0,98 | 0,69 | 0,98 | 0,93 |
+| **Test** | **0,98** | **0,72** | **0,98** | **0,92** |
+
+Sur le test, 47 billets sur 51 sont trouvés. Les 4 manqués sont des billets tout petits, pris de très loin (sur une chaise, un ordinateur, tenus en main au milieu de la pièce).
+
+### Étape 2 : comparaison honnête v1 / v2
+
+Pour savoir ce qu'apporte vraiment la détection, j'ai réentraîné les deux versions avec **exactement la même recette** (EfficientNetB0 gelé, mêmes augmentations, même couche de décision, 3 graines). Seule l'entrée change : la photo entière (v1) ou le billet découpé par le détecteur (v2). Chiffres produits par [`entrainement_v2/2_entrainer_classifieur.py`](../entrainement_v2/2_entrainer_classifieur.py) ([détail](../entrainement_v2/comparaison_v1_v2.csv)).
+
+| 3 graines, moyenne ± écart-type | v1 photo entière | v2 détection + classification |
+|---|---|---|
+| F1 macro, validation | 0,846 ± 0,021 | **0,868 ± 0,010** |
+| Bonnes réponses, test (sans seuil) | 93,5 % | 93,5 % |
+| Photos qui reçoivent une réponse, test | 97 % | 89 % |
+| Réponses justes parmi elles, test | 94,6 % | **97,1 %** |
+
+**Lecture honnête :**
+- **Sans seuil, jeu égal** sur le test : les photos du test ressemblent à celles de l'entraînement (mêmes fonds, mêmes lumières).
+- **La v2 se trompe moins quand elle répond** (97 % contre 95 %), mais répond un peu moins souvent : quand le billet est trop petit pour être trouvé, elle demande une nouvelle photo au lieu de deviner.
+- Cette recette fait mieux que celle du notebook v1 (88,2 % au test) : une partie du gain vient de là, pas seulement de la détection.
+
+### Modèle final v2 (dans `modele/`), mesuré avec `predire.py`
+
+| Test, 51 photos | v1 (entretien) | **v2** |
+|---|---|---|
+| Bonnes réponses sans seuil | 88,2 % | 88,2 % |
+| Photos qui reçoivent une réponse | 84 % | **88 %** |
+| Réponses justes parmi elles | 86 % (37 / 43) | **98 % (44 / 45)** |
+| Réponses fausses données | 6 | **1** |
+
+Détail des 7 photos sans bonne réponse :
+
+| Photo | Réponse de la v2 | Cause |
+|---|---|---|
+| [10000_D_08](../data/images/10000/10000_D_08.jpg) | 5 000 F (72 %), **seule erreur** | Billet plié en quatre : on voit surtout le verso, sans le chiffre |
+| [10000_D_05](../data/images/10000/10000_D_05.jpg), [10000_D_08b](../data/images/10000/10000_D_08b.jpg) | Reprends la photo | Billet tenu de loin ou plié : confiance sous 50 % |
+| [1000_E_09](../data/images/1000/1000_E_09.jpg), [2000_E_08](../data/images/2000/2000_E_08.jpg), [2000_E_09](../data/images/2000/2000_E_09.jpg), [10000_D_09](../data/images/10000/10000_D_09.jpg) | Aucun billet trouvé | Billet minuscule dans la photo (sur un ordinateur, une chaise, au sol) |
+
+### Nouveaux billets (8 photos, lumière jaune, `data/terrain/`)
+
+| | v1 (entretien) | **v2** |
+|---|---|---|
+| Réponses justes | 2 / 8 | **8 / 8** |
+| Réponses fausses | 1 / 8 | **0 / 8** |
+| « Reprends la photo » | 5 / 8 | 0 / 8 |
+
+C'est le résultat le plus important : sur des billets que le modèle n'a jamais vus, dans une lumière inhabituelle, **retirer le décor change tout**. À confirmer sur plus de photos (8 seulement, 2 billets).
+
+![Exemples de la v2](exemples_v2.jpg)
+
+---
+
+## Version 1 (soutenance)
+
+
 Tous les chiffres viennent du notebook [`notebooks/entrainement.ipynb`](../notebooks/entrainement.ipynb).
 
 **En résumé :** le modèle final (EfficientNetB0 pré-entraîné, base gelée) reconnaît **88,2 %** des photos de test (45 / 51), prises sur des billets jamais vus pendant l'entraînement.

@@ -1,0 +1,261 @@
+fichier,x0,y0,x1,y1,origine
+images/1000/1000_A_01.jpg,0.2593,0.2484,0.7448,0.8781,"auto FastSAM, vérifiée"
+images/1000/1000_A_02.jpg,0.0094,0.2925,0.6937,0.7448,"auto FastSAM, vérifiée"
+images/1000/1000_A_03.jpg,0.2697,0.1141,0.9108,0.9688,"auto FastSAM, vérifiée"
+images/1000/1000_A_03b.jpg,0.2884,0.1203,0.8548,0.9437,"auto FastSAM, vérifiée"
+images/1000/1000_A_04.jpg,0.2558,0.2675,0.7475,0.885,"auto GrabCut, vérifiée"
+images/1000/1000_A_05.jpg,0.029,0.4219,0.9149,0.7719,"auto FastSAM, vérifiée"
+images/1000/1000_A_06.jpg,0.2925,0.1531,0.7967,0.8234,"auto FastSAM, vérifiée"
+images/1000/1000_A_07.jpg,0.2591,0.3125,0.7608,0.945,"auto GrabCut, vérifiée"
+images/1000/1000_A_08.jpg,0.2531,0.1515,0.6875,0.7573,"auto FastSAM + classifieur, vérifiée"
+images/1000/1000_A_09.jpg,0.55,0.47,0.69,0.63,tracée à la main
+images/1000/1000_B_01.jpg,0.3631,0.3922,0.749,0.9266,"auto FastSAM, vérifiée"
+images/1000/1000_B_02.jpg,0.3797,0.251,0.9844,0.668,"auto FastSAM, vérifiée"
+images/1000/1000_B_03.jpg,0.2,0.13,0.83,0.93,tracée à la main
+images/1000/1000_B_03b.jpg,0.1469,0.1432,0.9938,0.7469,"auto FastSAM, vérifiée"
+images/1000/1000_B_04.jpg,0.1888,0.2234,0.7531,0.9828,"auto FastSAM, vérifiée"
+images/1000/1000_B_05.jpg,0.0521,0.2766,0.9848,0.6562,"auto FastSAM, vérifiée"
+images/1000/1000_B_06.jpg,0.4066,0.2,0.9212,0.9406,"auto FastSAM, vérifiée"
+images/1000/1000_B_07.jpg,0.2552,0.1328,0.8299,0.9297,"auto FastSAM, vérifiée"
+images/1000/1000_B_08.jpg,0.06,0.32,0.8,0.93,tracée à la main
+images/1000/1000_B_09.jpg,0.57,0.81,0.67,0.89,tracée à la main
+images/1000/1000_B_09b.jpg,0.44,0.32,0.56,0.41,tracée à la main
+images/1000/1000_C_01.jpg,0.2531,0.0766,0.6266,0.6016,"auto FastSAM, vérifiée"
+images/1000/1000_C_02.jpg,0.4046,0.3234,0.8506,0.9688,"auto FastSAM, vérifiée"
+images/1000/1000_C_03.jpg,0.1375,0.1329,0.935,0.7043,"auto GrabCut, vérifiée"
+images/1000/1000_C_03b.jpg,0.2292,0.055,0.8804,0.94,"auto GrabCut, vérifiée"
+images/1000/1000_C_04.jpg,0.299,0.185,0.8837,0.96,"auto GrabCut, vérifiée"
+images/1000/1000_C_05.jpg,0.0071,0.4953,0.967,0.8328,"auto FastSAM, vérifiée"
+images/1000/1000_C_06.jpg,0.2281,0.1556,0.8531,0.6017,"auto FastSAM, vérifiée"
+images/1000/1000_C_07.jpg,0.0897,0.265,0.9136,0.665,"auto GrabCut, vérifiée"
+images/1000/1000_C_08.jpg,0.1826,0.3609,0.832,0.8812,"auto FastSAM + classifieur, vérifiée"
+images/1000/1000_C_09.jpg,0.46,0.4,0.63,0.48,tracée à la main
+images/1000/1000_D_01.jpg,0.0344,0.3174,0.6906,0.7718,"auto FastSAM, vérifiée"
+images/1000/1000_D_02.jpg,0.3776,0.3016,0.8071,0.9313,"auto FastSAM, vérifiée"
+images/1000/1000_D_03.jpg,0.0094,0.1535,0.975,0.8631,"auto FastSAM, vérifiée"
+images/1000/1000_D_03b.jpg,0.05,0.1761,0.96,0.8804,"auto GrabCut, vérifiée"
+images/1000/1000_D_04.jpg,0.17,0.1,0.85,1.0,tracée à la main
+images/1000/1000_D_05.jpg,0.0399,0.4575,0.8472,0.8025,"auto GrabCut, vérifiée"
+images/1000/1000_D_06.jpg,0.3278,0.2062,0.8465,0.9781,"auto FastSAM, vérifiée"
+images/1000/1000_D_07.jpg,0.2759,0.1719,0.7427,0.8078,"auto FastSAM, vérifiée"
+images/1000/1000_D_08.jpg,0.2226,0.2675,0.8306,0.8175,"auto GrabCut, vérifiée"
+images/1000/1000_D_09.jpg,0.52,0.44,0.67,0.58,tracée à la main
+images/1000/1000_E_01.jpg,0.3297,0.2095,0.8984,0.6162,"auto FastSAM, vérifiée"
+images/1000/1000_E_02.jpg,0.3031,0.1494,0.9906,0.6432,"auto FastSAM, vérifiée"
+images/1000/1000_E_03.jpg,0.2614,0.0422,0.8859,0.9375,"auto FastSAM, vérifiée"
+images/1000/1000_E_03b.jpg,0.04,0.0731,0.95,0.8505,"auto GrabCut, vérifiée"
+images/1000/1000_E_04.jpg,0.332,0.2656,0.7656,0.8938,"auto FastSAM + classifieur, vérifiée"
+images/1000/1000_E_05.jpg,0.0581,0.3063,0.9461,0.6406,"auto FastSAM, vérifiée"
+images/1000/1000_E_06.jpg,0.39,0.13,0.81,0.66,tracée à la main
+images/1000/1000_E_07.jpg,0.2199,0.0453,0.8091,0.9656,"auto FastSAM + classifieur, vérifiée"
+images/1000/1000_E_08.jpg,0.02,0.1,0.9,0.73,tracée à la main
+images/1000/1000_E_09.jpg,0.5559,0.465,0.7493,0.815,"auto GrabCut, vérifiée"
+images/10000/10000_A_01.jpg,0.1473,0.2437,0.7448,0.9859,"auto FastSAM, vérifiée"
+images/10000/10000_A_02.jpg,0.2863,0.2984,0.7614,0.9516,"auto FastSAM + classifieur, vérifiée"
+images/10000/10000_A_03.jpg,0.2884,0.0484,0.9212,0.9812,"auto FastSAM, vérifiée"
+images/10000/10000_A_03b.jpg,0.2516,0.2635,0.9969,0.7739,"auto FastSAM, vérifiée"
+images/10000/10000_A_04.jpg,0.0156,0.1722,0.9266,0.778,"auto FastSAM + classifieur, vérifiée"
+images/10000/10000_A_05.jpg,0.4172,0.4066,0.8266,0.722,"auto FastSAM, vérifiée"
+images/10000/10000_A_05b.jpg,0.0747,0.2672,0.8651,0.5781,"auto FastSAM, vérifiée"
+images/10000/10000_A_06.jpg,0.22,0.2,0.9,0.88,tracée à la main
+images/10000/10000_A_06b.jpg,0.3506,0.1,0.9834,0.725,"auto FastSAM, vérifiée"
+images/10000/10000_A_07.jpg,0.0609,0.2427,0.8859,0.7863,"auto FastSAM, vérifiée"
+images/10000/10000_A_08.jpg,0.2,0.04,0.77,0.85,tracée à la main
+images/10000/10000_A_08b.jpg,0.1395,0.2675,0.8671,0.7975,"auto GrabCut, vérifiée"
+images/10000/10000_A_09.jpg,0.49,0.46,0.62,0.57,tracée à la main
+images/10000/10000_B_01.jpg,0.251,0.2562,0.6577,0.8562,"auto FastSAM, vérifiée"
+images/10000/10000_B_02.jpg,0.3029,0.1125,0.7718,0.7734,"auto FastSAM, vérifiée"
+images/10000/10000_B_03.jpg,0.2226,0.1175,0.7708,0.9225,"auto GrabCut, vérifiée"
+images/10000/10000_B_03b.jpg,0.305,0.2344,0.8071,0.9062,"auto FastSAM, vérifiée"
+images/10000/10000_B_04.jpg,0.3506,0.2391,0.8527,0.9812,"auto FastSAM, vérifiée"
+images/10000/10000_B_05.jpg,0.24,0.31,0.86,0.58,tracée à la main
+images/10000/10000_B_06.jpg,0.2075,0.0781,0.7075,0.7875,"auto FastSAM, vérifiée"
+images/10000/10000_B_07.jpg,0.02,0.0,0.98,1.0,tracée à la main
+images/10000/10000_B_07b.jpg,0.0031,0.0922,0.9693,0.9969,"auto FastSAM, vérifiée"
+images/10000/10000_B_08.jpg,0.52,0.44,0.81,0.64,tracée à la main
+images/10000/10000_B_09.jpg,0.2,0.12,0.33,0.24,tracée à la main
+images/10000/10000_B_10.jpg,0.1556,0.3094,0.7033,0.5281,"auto FastSAM, vérifiée"
+images/10000/10000_C_01.jpg,0.2957,0.105,0.887,0.935,"auto GrabCut, vérifiée"
+images/10000/10000_C_02.jpg,0.2407,0.0938,0.7946,0.8766,"auto FastSAM, vérifiée"
+images/10000/10000_C_03.jpg,0.3355,0.155,0.8439,0.89,"auto GrabCut, vérifiée"
+images/10000/10000_C_03b.jpg,0.2924,0.145,0.8306,0.915,"auto GrabCut, vérifiée"
+images/10000/10000_C_04.jpg,0.1,0.3921,0.8141,0.8755,"auto FastSAM, vérifiée"
+images/10000/10000_C_05.jpg,0.305,0.4047,0.8444,0.6312,"auto FastSAM, vérifiée"
+images/10000/10000_C_05b.jpg,0.0913,0.3688,0.8983,0.6453,"auto FastSAM, vérifiée"
+images/10000/10000_C_06.jpg,0.3154,0.2516,0.7303,0.8438,"auto FastSAM, vérifiée"
+images/10000/10000_C_08.jpg,0.3522,0.4,0.8106,0.7475,"auto GrabCut, vérifiée"
+images/10000/10000_C_09.jpg,0.75,0.47,0.89,0.64,tracée à la main
+images/10000/10000_C_09b.jpg,0.49,0.39,0.67,0.58,tracée à la main
+images/10000/10000_C_10.jpg,0.3,0.4,0.66,0.72,tracée à la main
+images/10000/10000_D_01.jpg,0.2359,0.1525,0.7076,0.865,"auto GrabCut, vérifiée"
+images/10000/10000_D_02.jpg,0.3921,0.2219,0.7822,0.8016,"auto FastSAM + classifieur, vérifiée"
+images/10000/10000_D_03.jpg,0.2492,0.17,0.7807,0.8825,"auto GrabCut, vérifiée"
+images/10000/10000_D_03b.jpg,0.3322,0.135,0.804,0.8,"auto GrabCut, vérifiée"
+images/10000/10000_D_04.jpg,0.24,0.22,0.7,0.76,tracée à la main
+images/10000/10000_D_05.jpg,0.29,0.46,0.59,0.59,tracée à la main
+images/10000/10000_D_05b.jpg,0.0041,0.3453,0.834,0.6672,"auto FastSAM + classifieur, vérifiée"
+images/10000/10000_D_06.jpg,0.3029,0.2703,0.7261,0.8578,"auto FastSAM, vérifiée"
+images/10000/10000_D_08.jpg,0.32,0.31,0.63,0.54,tracée à la main
+images/10000/10000_D_08b.jpg,0.25,0.12,0.83,0.93,tracée à la main
+images/10000/10000_D_09.jpg,0.44,0.47,0.54,0.57,tracée à la main
+images/10000/10000_D_10.jpg,0.31,0.29,0.63,0.65,tracée à la main
+images/2000/2000_A_01.jpg,0.2925,0.225,0.7344,0.8562,"auto FastSAM, vérifiée"
+images/2000/2000_A_02.jpg,0.18,0.22,0.9,0.8,tracée à la main
+images/2000/2000_A_03.jpg,0.15,0.12,0.75,0.95,tracée à la main
+images/2000/2000_A_03b.jpg,0.3299,0.1422,0.861,0.9328,"auto FastSAM + classifieur, vérifiée"
+images/2000/2000_A_04.jpg,0.1761,0.175,0.8206,0.93,"auto GrabCut, vérifiée"
+images/2000/2000_A_05.jpg,0.0187,0.4047,0.8734,0.7516,"auto FastSAM, vérifiée"
+images/2000/2000_A_06.jpg,0.4772,0.2719,0.9149,0.9375,"auto FastSAM, vérifiée"
+images/2000/2000_A_07.jpg,0.06,0.09,0.93,0.72,tracée à la main
+images/2000/2000_A_08.jpg,0.17,0.3,0.8,0.78,tracée à la main
+images/2000/2000_A_09.jpg,0.42,0.34,0.65,0.45,tracée à la main
+images/2000/2000_B_01.jpg,0.1245,0.3187,0.8963,0.6047,"auto FastSAM, vérifiée"
+images/2000/2000_B_02.jpg,0.2,0.43,0.88,0.68,tracée à la main
+images/2000/2000_B_03.jpg,0.0436,0.15,0.9689,0.5062,"auto FastSAM, vérifiée"
+images/2000/2000_B_03b.jpg,0.0897,0.3575,0.9302,0.67,"auto GrabCut, vérifiée"
+images/2000/2000_B_04.jpg,0.2593,0.2437,0.7635,0.9641,"auto FastSAM, vérifiée"
+images/2000/2000_B_05.jpg,0.1058,0.2719,0.8776,0.5766,"auto FastSAM, vérifiée"
+images/2000/2000_B_06.jpg,0.1826,0.4797,0.8797,0.8531,"auto FastSAM, vérifiée"
+images/2000/2000_B_07.jpg,0.2988,0.0781,0.917,0.9891,"auto FastSAM + classifieur, vérifiée"
+images/2000/2000_B_08.jpg,0.2724,0.305,0.8937,0.8,"auto GrabCut, vérifiée"
+images/2000/2000_B_09.jpg,0.45,0.34,0.65,0.45,tracée à la main
+images/2000/2000_C_01.jpg,0.2552,0.2141,0.778,0.8547,"auto FastSAM, vérifiée"
+images/2000/2000_C_02.jpg,0.0688,0.2344,0.7531,0.6888,"auto FastSAM, vérifiée"
+images/2000/2000_C_03.jpg,0.1224,0.0344,0.8942,0.9812,"auto FastSAM + classifieur, vérifiée"
+images/2000/2000_C_03b.jpg,0.04,0.2392,0.8875,0.8771,"auto GrabCut, vérifiée"
+images/2000/2000_C_04.jpg,0.2905,0.1281,0.8091,0.8906,"auto FastSAM + classifieur, vérifiée"
+images/2000/2000_C_05.jpg,0.056,0.3063,0.8693,0.6359,"auto FastSAM, vérifiée"
+images/2000/2000_C_06.jpg,0.19,0.1,0.88,0.58,tracée à la main
+images/2000/2000_C_07.jpg,0.0831,0.23,0.9435,0.645,"auto GrabCut, vérifiée"
+images/2000/2000_C_08.jpg,0.2,0.08,0.76,0.76,tracée à la main
+images/2000/2000_C_09.jpg,0.74,0.47,0.83,0.61,tracée à la main
+images/2000/2000_D_01.jpg,0.2593,0.2125,0.7178,0.8906,"auto FastSAM, vérifiée"
+images/2000/2000_D_02.jpg,0.0719,0.2842,0.7688,0.805,"auto FastSAM, vérifiée"
+images/2000/2000_D_03.jpg,0.1535,0.0078,0.8506,0.9875,"auto FastSAM, vérifiée"
+images/2000/2000_D_03b.jpg,0.26,0.03,0.8,0.97,tracée à la main
+images/2000/2000_D_04.jpg,0.0406,0.3216,0.8156,0.9046,"auto FastSAM, vérifiée"
+images/2000/2000_D_05.jpg,0.1766,0.1438,0.9391,0.5866,"auto FastSAM, vérifiée"
+images/2000/2000_D_06.jpg,0.3016,0.2095,0.9906,0.6535,"auto FastSAM, vérifiée"
+images/2000/2000_D_07.jpg,0.2062,0.2095,0.9187,0.6992,"auto FastSAM, vérifiée"
+images/2000/2000_D_08.jpg,0.2392,0.145,0.7907,0.75,"auto GrabCut, vérifiée"
+images/2000/2000_D_09.jpg,0.53,0.36,0.74,0.48,tracée à la main
+images/2000/2000_E_01.jpg,0.2365,0.2734,0.7282,0.8234,"auto FastSAM, vérifiée"
+images/2000/2000_E_02.jpg,0.3278,0.3578,0.7033,0.9281,"auto FastSAM, vérifiée"
+images/2000/2000_E_03.jpg,0.2075,0.2062,0.7635,0.9437,"auto FastSAM, vérifiée"
+images/2000/2000_E_03b.jpg,0.305,0.0172,0.8734,0.8469,"auto FastSAM, vérifiée"
+images/2000/2000_E_04.jpg,0.2884,0.1016,0.8672,0.9672,"auto FastSAM, vérifiée"
+images/2000/2000_E_05.jpg,0.1743,0.2484,0.9336,0.5703,"auto FastSAM, vérifiée"
+images/2000/2000_E_06.jpg,0.334,0.2125,0.8423,0.9578,"auto FastSAM, vérifiée"
+images/2000/2000_E_07.jpg,0.14,0.2,0.8,0.62,tracée à la main
+images/2000/2000_E_08.jpg,0.2,0.32,0.8,0.84,tracée à la main
+images/2000/2000_E_09.jpg,0.29,0.03,0.5,0.19,tracée à la main
+images/500/500_A_01.jpg,0.0747,0.4297,0.8423,0.775,"auto FastSAM, vérifiée"
+images/500/500_A_02.jpg,0.17,0.43,0.58,0.68,tracée à la main
+images/500/500_A_03.jpg,0.1411,0.1203,0.7801,0.9203,"auto FastSAM + classifieur, vérifiée"
+images/500/500_A_03b.jpg,0.0734,0.1203,0.9531,0.7469,"auto FastSAM + classifieur, vérifiée"
+images/500/500_A_04.jpg,0.08,0.37,0.96,0.76,tracée à la main
+images/500/500_A_04b.jpg,0.1328,0.4094,0.7801,0.6375,"auto FastSAM, vérifiée"
+images/500/500_A_05.jpg,0.1079,0.4531,0.8029,0.7484,"auto FastSAM, vérifiée"
+images/500/500_A_06.jpg,0.1639,0.05,0.7842,0.9094,"auto FastSAM, vérifiée"
+images/500/500_A_06b.jpg,0.25,0.25,0.6,0.42,tracée à la main
+images/500/500_A_07.jpg,0.2,0.05,0.88,0.93,tracée à la main
+images/500/500_A_08.jpg,0.3,0.51,0.55,0.73,tracée à la main
+images/500/500_A_09.jpg,0.38,0.32,0.65,0.47,tracée à la main
+images/500/500_B_01.jpg,0.0062,0.3406,0.9627,0.7203,"auto FastSAM, vérifiée"
+images/500/500_B_02.jpg,0.0207,0.4188,0.9606,0.7922,"auto FastSAM, vérifiée"
+images/500/500_B_03.jpg,0.1266,0.0172,0.7676,0.9781,"auto FastSAM, vérifiée"
+images/500/500_B_03b.jpg,0.1639,0.0484,0.8008,0.9641,"auto FastSAM, vérifiée"
+images/500/500_B_04.jpg,0.113,0.04,0.7741,0.96,"auto GrabCut, vérifiée"
+images/500/500_B_05.jpg,0.0187,0.1805,0.9672,0.8651,"auto FastSAM, vérifiée"
+images/500/500_B_06.jpg,0.2033,0.1812,0.6971,0.9938,"auto FastSAM, vérifiée"
+images/500/500_B_07.jpg,0.1805,0.1594,0.6867,0.8984,"auto FastSAM + classifieur, vérifiée"
+images/500/500_B_08.jpg,0.3719,0.4004,0.8625,0.6909,"auto FastSAM, vérifiée"
+images/500/500_B_09.jpg,0.49,0.39,0.62,0.63,tracée à la main
+images/500/500_B_09b.jpg,0.4,0.44,0.55,0.66,tracée à la main
+images/500/500_B_10.jpg,0.056,0.3187,0.8361,0.625,"auto FastSAM, vérifiée"
+images/500/500_B_11.jpg,0.1628,0.11,0.7243,0.515,"auto GrabCut, vérifiée"
+images/500/500_B_12.jpg,0.1369,0.4313,0.7967,0.9172,"auto FastSAM, vérifiée"
+images/500/500_B_13.jpg,0.1763,0.4859,0.695,0.8625,"auto FastSAM + classifieur, vérifiée"
+images/500/500_C_01.jpg,0.0104,0.3141,0.9813,0.7063,"auto FastSAM, vérifiée"
+images/500/500_C_02.jpg,0.0415,0.3453,0.8589,0.6781,"auto FastSAM, vérifiée"
+images/500/500_C_03.jpg,0.1411,0.0328,0.7573,0.9703,"auto FastSAM, vérifiée"
+images/500/500_C_03b.jpg,0.1556,0.0187,0.8091,0.9797,"auto FastSAM, vérifiée"
+images/500/500_C_03c.jpg,0.0781,0.1826,1.0,0.8091,"auto FastSAM, vérifiée"
+images/500/500_C_04.jpg,0.1846,0.0578,0.7261,0.9656,"auto FastSAM, vérifiée"
+images/500/500_C_05.jpg,0.23,0.3,0.61,0.86,tracée à la main
+images/500/500_C_06.jpg,0.2297,0.3838,0.8594,0.8174,"auto FastSAM, vérifiée"
+images/500/500_C_06b.jpg,0.45,0.25,0.78,0.82,tracée à la main
+images/500/500_C_07.jpg,0.2697,0.2875,0.6971,0.8844,"auto FastSAM, vérifiée"
+images/500/500_C_08.jpg,0.37,0.32,0.7,0.82,tracée à la main
+images/500/500_C_08b.jpg,0.3531,0.3029,0.9094,0.9938,"auto FastSAM, vérifiée"
+images/500/500_C_09.jpg,0.33,0.43,0.48,0.62,tracée à la main
+images/500/500_D_01.jpg,0.24,0.15,0.85,0.97,tracée à la main
+images/500/500_D_02.jpg,0.0547,0.1867,0.9703,0.8423,"auto FastSAM, vérifiée"
+images/500/500_D_03.jpg,0.1763,0.0375,0.8672,0.9844,"auto FastSAM, vérifiée"
+images/500/500_D_03b.jpg,0.2676,0.1094,0.8755,0.9781,"auto FastSAM, vérifiée"
+images/500/500_D_04.jpg,0.0399,0.2375,0.9568,0.6825,"auto GrabCut, vérifiée"
+images/500/500_D_05.jpg,0.1618,0.4656,0.9315,0.7781,"auto FastSAM, vérifiée"
+images/500/500_D_06.jpg,0.251,0.0719,0.8568,0.9859,"auto FastSAM, vérifiée"
+images/500/500_D_07.jpg,0.029,0.1719,0.9689,0.5391,"auto FastSAM, vérifiée"
+images/500/500_D_08.jpg,0.09,0.15,0.83,0.62,tracée à la main
+images/500/500_D_09.jpg,0.66,0.49,0.76,0.62,tracée à la main
+images/500/500_E_01.jpg,0.0041,0.2328,0.9751,0.6156,"auto FastSAM, vérifiée"
+images/500/500_E_02.jpg,0.0373,0.2313,0.9585,0.5859,"auto FastSAM, vérifiée"
+images/500/500_E_03.jpg,0.1971,0.0828,0.7905,0.9,"auto FastSAM, vérifiée"
+images/500/500_E_03b.jpg,0.1805,0.1031,0.7842,0.9844,"auto FastSAM, vérifiée"
+images/500/500_E_04.jpg,0.0747,0.0047,0.8423,0.9656,"auto FastSAM, vérifiée"
+images/500/500_E_05.jpg,0.08,0.05,0.72,0.92,tracée à la main
+images/500/500_E_06.jpg,0.2884,0.0547,0.8776,0.9453,"auto FastSAM, vérifiée"
+images/500/500_E_07.jpg,0.2406,0.3008,0.8844,0.7261,"auto FastSAM, vérifiée"
+images/500/500_E_08.jpg,0.0954,0.1984,0.7905,0.6687,"auto FastSAM, vérifiée"
+images/500/500_E_09.jpg,0.52,0.5,0.62,0.65,tracée à la main
+images/500/500_F_01.jpg,0.2292,0.26,0.7807,0.79,"auto GrabCut, vérifiée"
+images/500/500_F_02.jpg,0.3651,0.3063,0.7054,0.7937,"auto FastSAM, vérifiée"
+images/500/500_F_03.jpg,0.1728,0.07,0.814,0.935,"auto GrabCut, vérifiée"
+images/500/500_F_03b.jpg,0.2259,0.1075,0.8206,0.9375,"auto GrabCut, vérifiée"
+images/500/500_F_04.jpg,0.2905,0.2609,0.8216,0.9859,"auto FastSAM, vérifiée"
+images/500/500_F_05.jpg,0.11,0.4031,0.8195,0.6891,"auto FastSAM, vérifiée"
+images/500/500_F_06.jpg,0.1641,0.1763,0.9812,0.7365,"auto FastSAM + classifieur, vérifiée"
+images/500/500_F_07.jpg,0.3589,0.2734,0.8444,0.9578,"auto FastSAM, vérifiée"
+images/500/500_F_08.jpg,0.05,0.07,0.76,0.78,tracée à la main
+images/500/500_F_09.jpg,0.36,0.38,0.5,0.46,tracée à la main
+images/5000/5000_A_01.jpg,0.0,0.1929,0.8141,0.7407,"auto FastSAM, vérifiée"
+images/5000/5000_A_02.jpg,0.1618,0.0656,0.7407,0.8656,"auto FastSAM, vérifiée"
+images/5000/5000_A_03.jpg,0.0828,0.1784,0.9453,0.8423,"auto FastSAM, vérifiée"
+images/5000/5000_A_03b.jpg,0.05,0.03,0.8,0.97,tracée à la main
+images/5000/5000_A_04.jpg,0.22,0.2,0.97,0.7,tracée à la main
+images/5000/5000_A_05.jpg,0.0,0.37,0.86,0.71,tracée à la main
+images/5000/5000_A_06.jpg,0.28,0.05,0.94,0.83,tracée à la main
+images/5000/5000_A_07.jpg,0.1922,0.2386,0.9984,0.8299,"auto FastSAM, vérifiée"
+images/5000/5000_A_08.jpg,0.1993,0.3375,0.7409,0.735,"auto GrabCut, vérifiée"
+images/5000/5000_A_09.jpg,0.27,0.35,0.44,0.55,tracée à la main
+images/5000/5000_B_01.jpg,0.2359,0.145,0.7542,0.86,"auto GrabCut, vérifiée"
+images/5000/5000_B_02.jpg,0.1661,0.0875,0.8106,0.9225,"auto GrabCut, vérifiée"
+images/5000/5000_B_03.jpg,0.2116,0.1516,0.7593,0.9125,"auto FastSAM, vérifiée"
+images/5000/5000_B_03b.jpg,0.196,0.1875,0.7309,0.9175,"auto GrabCut, vérifiée"
+images/5000/5000_B_04.jpg,0.3651,0.3453,0.7407,0.8453,"auto FastSAM, vérifiée"
+images/5000/5000_B_05.jpg,0.2801,0.3516,0.8071,0.5625,"auto FastSAM, vérifiée"
+images/5000/5000_B_06.jpg,0.3527,0.3281,0.7033,0.8063,"auto FastSAM + classifieur, vérifiée"
+images/5000/5000_B_07.jpg,0.0391,0.0575,0.9563,1.0,"auto FastSAM, vérifiée"
+images/5000/5000_B_08.jpg,0.1993,0.3525,0.6545,0.71,"auto GrabCut, vérifiée"
+images/5000/5000_B_09.jpg,0.48,0.39,0.63,0.53,tracée à la main
+images/5000/5000_C_01.jpg,0.2303,0.0672,0.8444,0.9688,"auto FastSAM, vérifiée"
+images/5000/5000_C_02.jpg,0.2178,0.0281,0.861,0.9281,"auto FastSAM, vérifiée"
+images/5000/5000_C_03.jpg,0.2282,0.1109,0.8548,0.9391,"auto FastSAM, vérifiée"
+images/5000/5000_C_03b.jpg,0.1743,0.2125,0.666,0.8734,"auto FastSAM, vérifiée"
+images/5000/5000_C_04.jpg,0.2905,0.0203,0.8921,0.8406,"auto FastSAM, vérifiée"
+images/5000/5000_C_05.jpg,0.0498,0.2141,0.9876,0.5844,"auto FastSAM + classifieur, vérifiée"
+images/5000/5000_C_05b.jpg,0.2407,0.2625,0.9274,0.5375,"auto FastSAM, vérifiée"
+images/5000/5000_C_06.jpg,0.1109,0.2884,0.9016,0.8423,"auto FastSAM, vérifiée"
+images/5000/5000_C_07.jpg,0.0,0.0,1.0,1.0,tracée à la main
+images/5000/5000_C_08.jpg,0.2724,0.39,0.7708,0.805,"auto GrabCut, vérifiée"
+images/5000/5000_C_09.jpg,0.49,0.13,0.65,0.3,tracée à la main
+images/5000/5000_D_01.jpg,0.1888,0.2469,0.6162,0.8328,"auto FastSAM, vérifiée"
+images/5000/5000_D_02.jpg,0.1575,0.1927,0.7275,0.6047,"auto GrabCut, vérifiée"
+images/5000/5000_D_03.jpg,0.2469,0.175,0.7801,0.8328,"auto FastSAM, vérifiée"
+images/5000/5000_D_03b.jpg,0.2407,0.275,0.7614,0.8891,"auto FastSAM, vérifiée"
+images/5000/5000_D_04.jpg,0.2116,0.2203,0.7676,0.9688,"auto FastSAM, vérifiée"
+images/5000/5000_D_05.jpg,0.1722,0.3828,0.7905,0.6297,"auto FastSAM, vérifiée"
+images/5000/5000_D_06.jpg,0.1953,0.1784,0.8313,0.6577,"auto FastSAM + classifieur, vérifiée"
+images/5000/5000_D_07.jpg,0.0,0.0,1.0,1.0,tracée à la main
+images/5000/5000_D_09.jpg,0.46,0.06,0.58,0.2,tracée à la main
